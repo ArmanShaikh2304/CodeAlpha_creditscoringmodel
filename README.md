@@ -93,7 +93,7 @@ The project includes everything required in a production-style ML pipeline:
 - Boxplots
 - Pairplots
 - Feature Importance
-- Model Comparison Charts
+- Model Comparison Charts 
 - ROC Curve
 - Precision-Recall Curve
 
