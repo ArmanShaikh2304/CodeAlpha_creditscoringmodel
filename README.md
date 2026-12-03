@@ -141,7 +141,7 @@ Streamlit Web Application
 
 | Category | Technologies | 
 |-----------|--------------|
-| Language | Python |
+| Language | Python | 
 | Machine Learning | Scikit-Learn |
 | Data Processing | Pandas, NumPy |
 | Visualization | Matplotlib, Seaborn |
