@@ -159,7 +159,7 @@ The model is trained on the **UCI Statlog German Credit Dataset**, a widely used
 
 ### Target Labels
 
-| Original | Meaning |
+| Original | Meaning | 
 |----------|---------|
 | **1** | Good Credit |
 | **2** | Bad Credit |
