@@ -90,7 +90,7 @@ The project includes everything required in a production-style ML pipeline:
 - Class Distribution
 - Correlation Heatmap
 - Feature Distribution
-- Boxplots
+- Boxplots 
 - Pairplots
 - Feature Importance
 - Model Comparison Charts 
